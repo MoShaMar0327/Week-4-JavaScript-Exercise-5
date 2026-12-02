@@ -49,7 +49,11 @@ function getTimestamp() {
 }
 
 */
-const getTimestamp = () => Date.now();
+const getTimestamp = () => Date.now()
+
+console.log("add(5, 3):", add(5, 3))
+console.log("greet('Maya'):", greet("Maya"))
+console.log("getTimestamp():", getTimestamp())
 
 // TODO: Use arrow functions with array methods
 const users = [
